@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!--
+  pages/conseils.html - Conseils et bonnes pratiques
+  En-tête partagé avec le site ; contient le menu hamburger pour mobile.
+-->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tercinet Coiffure</title>
+  <link rel="icon" type="image/jpeg" href="../images/Tercinet Coiffure.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <div class="app-container">
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand-section">
+          <a class="brand" href="../index.html" aria-label="Accueil Tercinet Coiffure">
+            <span class="brand-mark">
+              <img src="../images/Tercinet Coiffure.jpeg" alt="Logo Tercinet Coiffure" />
+            </span>
+            <div>
+              <h1>Tercinet Coiffure</h1>
+              <p class="brand-subtitle">Coiffure femme, style et elegance</p>
+            </div>
+          </a>
+          <!-- En-tête : logo/titre + navigation principale. Le bouton hamburger
+            pour mobile se place à droite du titre. -->
+          <nav class="nav-buttons" aria-label="Navigation principale">
+            <a href="../index.html" class="nav-btn">Accueil</a>
+            <a href="coiffures.html" class="nav-btn">Coiffures</a>
+            <a href="conseils.html" class="nav-btn active" aria-current="page">Conseils</a>
+            <a href="contact.html" class="nav-btn">Rendez-vous</a>
+          </nav>
+          <!-- Bouton menu hamburger (mobile/tablette) -->
+          <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero conseils : introduit les bonnes pratiques avant/apres la coiffure. -->
+      <section class="page-hero">
+        <span class="eyebrow">Guide beaute</span>
+        <h2>Conseils pour une coiffure durable</h2>
+        <p>Quelques reperes simples pour preparer votre rendez-vous et garder un resultat propre.</p>
+      </section>
+
+      <!-- Cartes conseils : chaque bloc renvoie vers une fenetre utile du site. -->
+      <section class="advice-grid">
+        <article class="advice-card">
+          <h3>Avant le rendez-vous</h3>
+          <p>Lavez et demellez vos cheveux si possible. Evitez les produits trop gras avant les nattes ou la pose.</p>
+          <a href="contact.html">Planifier un rendez-vous</a>
+        </article>
+
+        <article class="advice-card">
+          <h3>Entretenir les nattes</h3>
+          <p>Hydratez legerement le cuir chevelu, protegez la coiffure la nuit et evitez de trop tirer les racines.</p>
+          <a href="coiffures.html#nattes">Voir les nattes</a>
+        </article>
+
+        <article class="advice-card">
+          <h3>Choisir une perruque</h3>
+          <p>Choisissez une coupe adaptee a votre visage et prevoyez une pose confortable pour le quotidien.</p>
+          <a href="coiffures.html#perruque">Voir la pose perruque</a>
+        </article>
+
+        <article class="advice-card">
+          <h3>Pour une ceremonie</h3>
+          <p>Reservez plus tot pour tester le style, harmoniser les accessoires et eviter la precipitation.</p>
+          <a href="chatbot.html">Demander conseil</a>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer anime : grande zone de contact, liens rapides et effet lumineux en arriere-plan. -->
+    <footer class="site-footer">
+      <div class="footer-lines" aria-hidden="true">
+        <svg viewBox="0 0 1200 360" preserveAspectRatio="none">
+          <path class="footer-line line-one" d="M-80 280 C180 80 360 410 620 170 C820 -10 960 70 1280 10" />
+          <path class="footer-line line-two" d="M-60 80 C220 260 430 20 690 230 C900 400 1030 120 1260 260" />
+        </svg>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-grid">
+          <div>
+            <h3>Navigation</h3>
+            <a href="../index.html">Accueil</a>
+            <a href="coiffures.html">Coiffures</a>
+            <a href="conseils.html">Conseils</a>
+            <a href="contact.html">Rendez-vous</a>
+          </div>
+          <div>
+            <h3>Prestations</h3>
+            <a href="coiffures.html#nattes">Nattes femmes</a>
+            <a href="coiffures.html#tissage">Tissage naturel</a>
+            <a href="coiffures.html#perruque">Pose perruque</a>
+            <a href="chatbot.html">Assistant coiffure</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <a href="tel:+221000000000">Appeler</a>
+            <a href="https://wa.me/221000000000" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:contact@tercinetcoiffure.com">Email</a>
+          </div>
+          <form class="footer-newsletter">
+            <h3>Recevoir les nouveautes</h3>
+            <label>
+              Email
+              <input type="email" placeholder="votre@email.com" />
+            </label>
+            <button type="submit">S'inscrire</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>TERCINET COIFFURE - TOUS DROITS RESERVES 2026</span>
+        <span>Coiffure femme - Dakar</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Chatbot flottant : permet de poser une question sans quitter les conseils. -->
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-bubble" id="chatBubble" title="Ouvrir le chat">💬</button>
+    <div class="chat-widget-panel">
+      <div class="chat-widget-header">
+        <h3>Assistant Tercinet</h3>
+        <span class="live-badge chat-live-badge">LIVE</span>
+        <button class="close-chat" id="closeChat">x</button>
+      </div>
+      <div class="chat-widget-messages" id="chatWidgetMessages">
+        <div class="message bot">Bonjour ! Besoin d'un conseil cheveux ?</div>
+      </div>
+      <div class="chat-widget-input">
+        <input id="chatWidgetInput" type="text" placeholder="Votre message..." />
+        <button id="sendChatWidget">➤</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>

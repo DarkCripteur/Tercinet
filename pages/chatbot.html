@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+  pages/chatbot.html - Page dédiée à l'assistant / chatbot
+  Contenu minimal : en-tête partagé, zone de discussion, pied de page.
+  Ce fichier sert de point d'entrée si vous voulez une page dédiée
+  au chatbot (le widget flottant existe déjà sur toutes les pages).
+-->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tercinet Coiffure</title>
+  <link rel="icon" type="image/jpeg" href="../images/Tercinet Coiffure.jpeg">
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <!-- Header partagé -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand-section">
+        <a class="brand" href="../index.html" aria-label="Accueil Tercinet Coiffure">
+          <span class="brand-mark">
+            <img src="../images/Tercinet Coiffure.jpeg" alt="Logo Tercinet Coiffure" />
+          </span>
+          <div>
+            <h1>Tercinet Coiffure</h1>
+            <p class="brand-subtitle">Coiffure femme, style et elegance</p>
+          </div>
+        </a>
+
+        <!-- Navigation principale (peut être repliée sur mobile) -->
+        <nav class="nav-buttons" aria-label="Navigation principale">
+          <a href="../index.html" class="nav-btn">Accueil</a>
+          <a href="coiffures.html" class="nav-btn">Coiffures</a>
+          <a href="conseils.html" class="nav-btn">Conseils</a>
+          <a href="contact.html" class="nav-btn">Rendez-vous</a>
+        </nav>
+
+        <!-- Bouton menu hamburger (mobile/tablette) -->
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Zone principale : titre et explication rapide -->
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow">Assistant</span>
+      <h2>Assistant coiffure</h2>
+      <p>Posez vos questions au chatbot ou utilisez le widget flottant.</p>
+    </section>
+
+    <!-- Exemple : zone de chat centralisée (si besoin) -->
+    <section class="chatbot-section">
+      <div class="chat-window" id="chatWindow">
+        <!-- Les messages sont ajoutés dynamiquement par `script.js` -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer partagé -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Navigation</h3>
+        <a href="../index.html">Accueil</a>
+        <a href="coiffures.html">Coiffures</a>
+        <a href="conseils.html">Conseils</a>
+        <a href="contact.html">Rendez-vous</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="tel:+221000000000">Appeler</a>
+        <a href="mailto:contact@tercinetcoiffure.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>

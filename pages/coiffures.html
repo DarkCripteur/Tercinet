@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!--
+  coiffures.html - Page Catalogue des Coiffures
+  Affiche la galerie de tous les styles disponibles avec recherche et filtrage.
+  Sections : en-tête, hero, formulaire recherche, grille catalogue, pied de page, chat widget
+-->
+<html lang="fr">
+<head>
+  <!-- META - Encodage et viewport responsive -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TITRE - Affiche dans l'onglet navigateur -->
+  <title>Tercinet Coiffure</title>
+  <!-- FAVICON - Icone dans l'onglet -->
+  <link rel="icon" type="image/jpeg" href="../images/Tercinet Coiffure.jpeg">
+  <!-- POLICES - Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- STYLES - Feuille de styles principale -->
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <!-- CONTENEUR PRINCIPAL - Structure generale du site -->
+  <div class="app-container">
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand-section">
+          <a class="brand" href="../index.html" aria-label="Accueil Tercinet Coiffure">
+            <span class="brand-mark">
+              <img src="../images/Tercinet Coiffure.jpeg" alt="Logo Tercinet Coiffure" />
+            </span>
+            <div>
+              <h1>Tercinet Coiffure</h1>
+              <p class="brand-subtitle">Coiffure femme, style et elegance</p>
+            </div>
+          </a>
+          <!-- En-tête : logo/titre + navigation principale. Le bouton hamburger
+            pour mobile se place à droite du titre. -->
+          <nav class="nav-buttons" aria-label="Navigation principale">
+            <a href="../index.html" class="nav-btn">Accueil</a>
+            <a href="coiffures.html" class="nav-btn active" aria-current="page">Coiffures</a>
+            <a href="conseils.html" class="nav-btn">Conseils</a>
+            <a href="contact.html" class="nav-btn">Rendez-vous</a>
+          </nav>
+          <!-- Bouton menu hamburger (mobile/tablette) -->
+          <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero de la page : resume le contenu avant les cartes de prestations. -->
+      <section class="page-hero">
+        <span class="eyebrow">Catalogue coiffure</span>
+        <h2>Prestations de nos modeles </h2>
+        <p>Des styles choisis pour mettre en valeur votre visage, votre rythme et vos envies.</p>
+      </section>
+
+      <!-- Cartes de coiffures : chaque lien ouvre directement la fenetre Rendez-vous avec le modele choisi. -->
+      <section class="service-grid">
+        <article class="service-card" id="nattes">
+          <img class="service-image" src="https://images.pexels.com/photos/8511174/pexels-photo-8511174.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Coiffure nattes bohemes femme" />
+          <span class="service-tag">Protecteur</span>
+          <h3>Nattes bohemes</h3>
+          <p>Look chic, leger et feminin pour sorties, vacances et occasions.</p>
+          <strong>A partir de 15 000 FCFA</strong>
+          <a href="contact.html?style=nattes-bohemes">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=900&auto=format&fit=crop" alt="Chignon Afro" />
+          <span class="service-tag">Evenement</span>
+          <h3>Chignon Afro</h3>
+          <p>Un chignon volumineux, elegant et parfait pour une ceremonie.</p>
+          <strong>A partir de 12 000 FCFA</strong>
+          <a href="contact.html?style=chignon-afro">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.pexels.com/photos/11466070/pexels-photo-11466070.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Knotless braids" />
+          <span class="service-tag">Premium</span>
+          <h3>Knotless braids</h3>
+          <p>Confort, volume maitrise et rendu naturel pour longue tenue.</p>
+          <strong>A partir de 18 000 FCFA</strong>
+          <a href="contact.html?style=knotless">Reserver ce style</a>
+        </article>
+
+        <article class="service-card" id="tissage">
+          <img class="service-image" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=900&auto=format&fit=crop" alt="Tissage naturel femme" />
+          <span class="service-tag">Volume</span>
+          <h3>Tissage naturel</h3>
+          <p>Pose soignee pour un resultat elegant, souple et facile a porter.</p>
+          <strong>A partir de 12 000 FCFA</strong>
+          <a href="contact.html?style=tissage">Reserver ce style</a>
+        </article>
+
+        <article class="service-card" id="perruque">
+          <img class="service-image" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=900&auto=format&fit=crop" alt="Pose perruque frontale" />
+          <span class="service-tag">Luxe</span>
+          <h3>Pose perruque frontale</h3>
+          <p>Ajustement, fixation frontale et finition naturelle.</p>
+          <strong>A partir de 20 000 FCFA</strong>
+          <a href="contact.html?style=perruque-frontale">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.pexels.com/photos/13452940/pexels-photo-13452940.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Passion twists" />
+          <span class="service-tag">Tendance</span>
+          <h3>Passion twists</h3>
+          <p>Twists souples, modernes et faciles a porter au quotidien.</p>
+          <strong>A partir de 17 000 FCFA</strong>
+          <a href="contact.html?style=passion-twists">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=900&auto=format&fit=crop" alt="Faux locks" />
+          <span class="service-tag">Protecteur</span>
+          <h3>Faux locks</h3>
+          <p>Effet locks stylise, protecteur et elegant sans engagement permanent.</p>
+          <strong>A partir de 18 000 FCFA</strong>
+          <a href="contact.html?style=faux-locks">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?q=80&w=900&auto=format&fit=crop" alt="Natural locks" />
+          <span class="service-tag">Naturel</span>
+          <h3>Natural locks</h3>
+          <p>Un style naturel, affirme et soigne pour sublimer la texture.</p>
+          <strong>A partir de 16 000 FCFA</strong>
+          <a href="contact.html?style=natural-locks">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.unsplash.com/photo-1595475884562-073c30d45670?q=80&w=900&auto=format&fit=crop" alt="Bora braids" />
+          <span class="service-tag">Boheme</span>
+          <h3>Bora braids</h3>
+          <p>Des braids legeres avec une finition feminine et raffinee.</p>
+          <strong>A partir de 22 000 FCFA</strong>
+          <a href="contact.html?style=bora-braids">Reserver ce style</a>
+        </article>
+
+        <article class="service-card">
+          <img class="service-image" src="https://images.pexels.com/photos/32426331/pexels-photo-32426331.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Micro twists" />
+          <span class="service-tag">Precision</span>
+          <h3>Micro twists</h3>
+          <p>Twists fins, detailles et durables pour un rendu tres soigne.</p>
+          <strong>A partir de 25 000 FCFA</strong>
+          <a href="contact.html?style=micro-twists">Reserver ce style</a>
+        </article>
+      </section>
+      
+    </main>
+
+    <!-- Footer anime : grande zone de contact, liens rapides et effet lumineux en arriere-plan. -->
+    <footer class="site-footer">
+      <div class="footer-lines" aria-hidden="true">
+        <svg viewBox="0 0 1200 360" preserveAspectRatio="none">
+          <path class="footer-line line-one" d="M-80 280 C180 80 360 410 620 170 C820 -10 960 70 1280 10" />
+          <path class="footer-line line-two" d="M-60 80 C220 260 430 20 690 230 C900 400 1030 120 1260 260" />
+        </svg>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-grid">
+          <div>
+            <h3>Navigation</h3>
+            <a href="../index.html">Accueil</a>
+            <a href="coiffures.html">Coiffures</a>
+            <a href="conseils.html">Conseils</a>
+            <a href="contact.html">Rendez-vous</a>
+          </div>
+          <div>
+            <h3>Prestations</h3>
+            <a href="coiffures.html#nattes">Nattes femmes</a>
+            <a href="coiffures.html#tissage">Tissage naturel</a>
+            <a href="coiffures.html#perruque">Pose perruque</a>
+            <a href="chatbot.html">Assistant coiffure</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <a href="tel:+221000000000">Appeler</a>
+            <a href="https://wa.me/221000000000" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:contact@tercinetcoiffure.com">Email</a>
+          </div>
+          <form class="footer-newsletter">
+            <h3>Recevoir les nouveautes</h3>
+            <label>
+              Email
+              <input type="email" placeholder="votre@email.com" />
+            </label>
+            <button type="submit">S'inscrire</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>TERCINET COIFFURE - TOUS DROITS RESERVES 2026</span>
+        <span>Coiffure femme - Dakar</span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-bubble" id="chatBubble" title="Ouvrir le chat">💬</button>
+    <div class="chat-widget-panel">
+      <div class="chat-widget-header">
+        <h3>Assistant Tercinet</h3>
+        <span class="live-badge chat-live-badge">LIVE</span>
+        <button class="close-chat" id="closeChat">x</button>
+      </div>
+      <div class="chat-widget-messages" id="chatWidgetMessages">
+        <div class="message bot">Bonjour ! Je peux vous aider a choisir une coiffure.</div>
+      </div>
+      <div class="chat-widget-input">
+        <input id="chatWidgetInput" type="text" placeholder="Votre message..." />
+        <button id="sendChatWidget">➤</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>

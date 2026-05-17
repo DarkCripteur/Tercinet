@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!--
+  index.html - Page d'accueil
+  Sections clefs : head, en-tête (logo/titre + navigation + menu hamburger), main, pied de page, widget de chat
+  Les commentaires dans le HTML/CSS/JS aident à naviguer dans le projet.
+-->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tercinet Coiffure</title>
+  <link rel="icon" type="image/jpeg" href="images/Tercinet Coiffure.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="home-page">
+  <div class="app-container">
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand-section">
+          <a class="brand" href="index.html" aria-label="Accueil Tercinet Coiffure">
+            <span class="brand-mark">
+              <img src="images/Tercinet Coiffure.jpeg" alt="Logo Tercinet Coiffure" />
+            </span>
+            <div>
+              <h1>Tercinet Coiffure</h1>
+              <p class="brand-subtitle">Coiffure femme, style et elegance</p>
+            </div>
+          </a>
+          <!-- En-tête : logo/titre + navigation principale. Le bouton hamburger
+            est utilisé sur mobile/tablette et se place à droite du titre. -->
+          <nav class="nav-buttons" aria-label="Navigation principale">
+            <a href="index.html" class="nav-btn active" aria-current="page">Accueil</a>
+            <a href="pages/coiffures.html" class="nav-btn">Coiffures</a>
+            <a href="pages/conseils.html" class="nav-btn">Conseils</a>
+            <a href="pages/contact.html" class="nav-btn">Rendez-vous</a>
+          </nav>
+          <!-- Bouton menu hamburger (visible en mobile/tablette) -->
+          <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero principal : premiere impression du site et acces rapide aux actions importantes. -->
+      <section class="hero-section">
+        <div class="hero-copy">
+          <span class="eyebrow">Salon feminin premium</span>
+          <h2>
+            <span>Des coiffures</span>
+            <span>qui soignent</span>
+            <span>votre presence.</span>
+          </h2>
+          <p>
+            Tercinet Coiffure vous accompagne pour choisir, reserver et entretenir
+            des styles feminins modernes : nattes, tissages, perruques, chignons
+            et looks de ceremonie.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/coiffures.html" class="primary-link">Voir les coiffures</a>
+            <a href="pages/contact.html" class="secondary-link">Reserver</a>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Section des fenetres principales : chaque carte redirige vers une page precise. -->
+      <section class="content-section" id="coiffures">
+        <div class="section-heading">
+          <span class="eyebrow">Univers coiffure</span>
+          <h2>Choisissez votre fenetre beaute</h2>
+        </div>
+
+        <div class="feature-grid">
+          <a class="feature-card" href="pages/coiffures.html#nattes">
+            <span>Nattes</span>
+            <h3>Nattes bohemes et collees</h3>
+            <p>Styles protecteurs, finitions propres, avec ou sans meches.</p>
+          </a>
+          <a class="feature-card" href="pages/coiffures.html#tissage">
+            <span>Tissage</span>
+            <h3>Volume et naturel</h3>
+            <p>Pose soignee pour un rendu feminin, durable et elegant.</p>
+          </a>
+          <a class="feature-card" href="pages/coiffures.html#perruque">
+            <span>Perruque</span>
+            <h3>Pose perruque</h3>
+            <p>Ajustement, fixation et conseil pour un resultat confortable.</p>
+          </a>
+          <a class="feature-card" href="pages/conseils.html">
+            <span>Conseils</span>
+            <h3>Entretien cheveux</h3>
+            <p>Preparer son rendez-vous et garder une coiffure impeccable.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Parcours client : explique comment passer du conseil a la reservation. -->
+      <section class="split-section">
+        <div>
+          <span class="eyebrow">Reservation rapide</span>
+          <h2>Un parcours simple, comme une conversation.</h2>
+          <p>
+            Consultez les styles, lisez les conseils, puis envoyez votre demande
+            de rendez-vous. Chaque lien vous amene directement a la bonne fenetre.
+          </p>
+        </div>
+        <div class="link-list">
+          <a href="pages/coiffures.html">Explorer les prestations</a>
+          <a href="pages/conseils.html">Lire les conseils beaute</a>
+          <a href="pages/contact.html">Remplir le formulaire</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer anime : grande zone de contact, liens rapides et effet lumineux en arriere-plan. -->
+    <footer class="site-footer">
+      <div class="footer-lines" aria-hidden="true">
+        <svg viewBox="0 0 1200 360" preserveAspectRatio="none">
+          <path class="footer-line line-one" d="M-80 280 C180 80 360 410 620 170 C820 -10 960 70 1280 10" />
+          <path class="footer-line line-two" d="M-60 80 C220 260 430 20 690 230 C900 400 1030 120 1260 260" />
+        </svg>
+      </div>
+
+
+
+        <div class="footer-grid">
+          <div>
+            <h3>Navigation</h3>
+            <a href="index.html">Accueil</a>
+            <a href="pages/coiffures.html">Coiffures</a>
+            <a href="pages/conseils.html">Conseils</a>
+            <a href="pages/contact.html">Rendez-vous</a>
+          </div>
+          <div>
+            <h3>Prestations</h3>
+            <a href="pages/coiffures.html#nattes">Nattes femmes</a>
+            <a href="pages/coiffures.html#tissage">Tissage naturel</a>
+            <a href="pages/coiffures.html#perruque">Pose perruque</a>
+            <a href="pages/chatbot.html">Assistant coiffure</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <a href="tel:+221000000000">+33 XX XXX XX XX</a>
+            <a href="https://wa.me/221000000000" target="_blank" rel="noopener">+221 XX XXX XX XX</a>
+            <a href="mailto:contact@tercinetcoiffure.com">contact@tercinetcoiffure.com</a>
+          </div>
+          <form class="footer-newsletter">
+            <h3>Recevoir les nouveautes</h3>
+            <label>
+              Email
+              <input type="email" placeholder="votre@email.com" />
+            </label>
+            <button type="submit">S'inscrire</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>TERCINET COIFFURE - TOUS DROITS RESERVES 2026</span>
+        <span>Coiffure femme - Dakar</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Chatbot flottant : disponible sur toutes les pages pour aider sans changer de fenetre. -->
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-bubble" id="chatBubble" title="Ouvrir le chat">💬</button>
+    <div class="chat-widget-panel">
+      <div class="chat-widget-header">
+        <h3>Assistant Tercinet</h3>
+        <span class="live-badge chat-live-badge">LIVE</span>
+        <button class="close-chat" id="closeChat">x</button>
+      </div>
+      <div class="chat-widget-messages" id="chatWidgetMessages">
+        <div class="message bot">Bonjour ! Comment puis-je vous aider ?</div>
+      </div>
+      <div class="chat-widget-input">
+        <input id="chatWidgetInput" type="text" placeholder="Votre message..." />
+        <button id="sendChatWidget">➤</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

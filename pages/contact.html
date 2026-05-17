@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- META - Encodage et responsive design -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TITRE DE PAGE - Affiche dans l'onglet du navigateur -->
+  <title>Tercinet Coiffure</title>
+  <!-- ICONE - Favicon affichee dans l'onglet du navigateur -->
+  <link rel="icon" type="image/jpeg" href="../images/Tercinet Coiffure.jpeg">
+  <!-- POLICES - Google Fonts pour Montserrat et Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- STYLES - Feuille de styles principale -->
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <!-- CONTENEUR PRINCIPAL - Structure generale du site -->
+  <div class="app-container">
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand-section">
+          <a class="brand" href="../index.html" aria-label="Accueil Tercinet Coiffure">
+            <span class="brand-mark">
+              <img src="../images/Tercinet Coiffure.jpeg" alt="Logo Tercinet Coiffure" />
+            </span>
+            <div>
+              <h1>Tercinet Coiffure</h1>
+              <p class="brand-subtitle">Coiffure femme, style et elegance</p>
+            </div>
+          </a>
+          <!-- En-tête : logo/titre + navigation principale. Le bouton hamburger
+            pour mobile se place à droite du titre. -->
+          <nav class="nav-buttons" aria-label="Navigation principale">
+            <a href="../index.html" class="nav-btn">Accueil</a>
+            <a href="coiffures.html" class="nav-btn">Coiffures</a>
+            <a href="conseils.html" class="nav-btn">Conseils</a>
+            <a href="contact.html" class="nav-btn active" aria-current="page">Rendez-vous</a>
+          </nav>
+          <!-- Bouton menu hamburger (mobile/tablette) -->
+          <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero de reservation : presente l'objectif de la page avant le formulaire. -->
+      <section class="page-hero">
+        <span class="eyebrow">Reservation</span>
+        <h2>Reservez votre coiffure</h2>
+        <p>Envoyez votre demande. Une conseillere vous recontacte pour confirmer le style, le tarif et le creneau.</p>
+      </section>
+
+      <!-- Formulaire + aide : la cliente peut reserver ou ouvrir une page de conseil. -->
+      <section class="booking-layout">
+        <form class="booking-form" id="bookingForm">
+          <!-- Nombre de personnes pour la reservation -->
+          <label>
+            Nombre de personnes
+            <select id="quantitySelect" required>
+              <option value="">Selectionnez le nombre</option>
+              <option value="1">1 personne</option>
+              <option value="2">2 personnes</option>
+              <option value="3">3 personnes</option>
+              <option value="4">4 personnes</option>
+              <option value="5">5 personnes</option>
+              <option value="6">6 personnes</option>
+              <option value="7">7 personnes</option>
+              <option value="8">8 personnes</option>
+              <option value="9">9 personnes</option>
+              <option value="10">10 personnes</option>
+            </select>
+          </label>
+
+          <!-- Conteneur pour les modeles de chaque personne (genere dynamiquement) -->
+          <div id="modelsContainer"></div>
+
+          <!-- Nom complet -->
+          <label>
+            Nom complet
+            <input id="nameInput" type="text" placeholder="Votre nom complet" required />
+          </label>
+
+          <label>
+            Numero WhatsApp
+            <input id="phoneInput" type="tel" placeholder="+221 00 000 00 00" required />
+          </label>
+
+          <label>
+            Quartier
+            <input id="areaInput" type="text" placeholder="Votre quartier" required />
+          </label>
+
+          <button class="form-submit" type="submit">Envoyer la demande</button>
+          <p>Vous pouvez aussi demander conseil au chatbot avant de reserver.</p>
+        </form>
+
+        <aside class="booking-panel">
+          <span class="eyebrow">Aide rapide</span>
+          <h3>Vous hésitez sur le style ?</h3>
+          <p>Le chatbot peut recommander une coiffure selon l'occasion, le budget et le temps disponible.</p>
+          <a href="chatbot.html">Ouvrir le chatbot</a>
+          <a href="coiffures.html">Voir les prestations</a>
+          <a href="conseils.html">Lire les conseils</a>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Footer anime : grande zone de contact, liens rapides et effet lumineux en arriere-plan. -->
+    <footer class="site-footer">
+      <div class="footer-lines" aria-hidden="true">
+        <svg viewBox="0 0 1200 360" preserveAspectRatio="none">
+          <path class="footer-line line-one" d="M-80 280 C180 80 360 410 620 170 C820 -10 960 70 1280 10" />
+          <path class="footer-line line-two" d="M-60 80 C220 260 430 20 690 230 C900 400 1030 120 1260 260" />
+        </svg>
+      </div>
+
+        <div class="footer-grid">
+          <div>
+            <h3>Navigation</h3>
+            <a href="../index.html">Accueil</a>
+            <a href="coiffures.html">Coiffures</a>
+            <a href="conseils.html">Conseils</a>
+            <a href="contact.html">Rendez-vous</a>
+          </div>
+          <div>
+            <h3>Prestations</h3>
+            <a href="coiffures.html#nattes">Nattes femmes</a>
+            <a href="coiffures.html#tissage">Tissage naturel</a>
+            <a href="coiffures.html#perruque">Pose perruque</a>
+            <a href="chatbot.html">Assistant coiffure</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <a href="tel:+221000000000">Appeler</a>
+            <a href="https://wa.me/221000000000" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:contact@tercinetcoiffure.com">Email</a>
+          </div>
+          <form class="footer-newsletter">
+            <h3>Recevoir les nouveautes</h3>
+            <label>
+              Email
+              <input type="email" placeholder="votre@email.com" />
+            </label>
+            <button type="submit">S'inscrire</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>TERCINET COIFFURE - TOUS DROITS RESERVES 2026</span>
+        <span>Coiffure femme - Dakar</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Chatbot flottant : garde l'assistance visible pendant la reservation. -->
+  <div class="chat-widget" id="chatWidget">
+    <button class="chat-bubble" id="chatBubble" title="Ouvrir le chat">💬</button>
+    <div class="chat-widget-panel">
+      <div class="chat-widget-header">
+        <h3>Assistant Tercinet</h3>
+        <span class="live-badge chat-live-badge">LIVE</span>
+        <button class="close-chat" id="closeChat">x</button>
+      </div>
+      <div class="chat-widget-messages" id="chatWidgetMessages">
+        <div class="message bot">Bonjour ! Je peux vous aider avant votre reservation.</div>
+      </div>
+      <div class="chat-widget-input">
+        <input id="chatWidgetInput" type="text" placeholder="Votre message..." />
+        <button id="sendChatWidget">➤</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>
