@@ -96,9 +96,7 @@ const footerNewsletterForms =
 
 // ======================================================
 // GESTION DU FORMULAIRE MULTI-PERSONNES
-// ======================================================
-
-// Liste des modeles disponibles pour chaque personne
+// ======================================================// Liste des modeles disponibles pour chaque personne
 const modelesOptions = [
   { value: 'nattes-bohemes', label: 'Nattes bohemes' },
   { value: 'chignon-afro', label: 'Chignon Afro' },
